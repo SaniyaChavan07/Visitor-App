@@ -1,0 +1,73 @@
+body {
+  background-color: black;
+  color: #333;
+}
+
+.app {
+  text-align: center;
+}
+
+.navbar {
+  background-color: black;
+  padding: 1em;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.page {
+  max-width: 600px;
+  margin: 2em auto;
+  background-color: black;
+  padding: 2em;
+  border-radius: 10px;
+}
+
+input {
+  width: 80%;
+  padding: 0.7em;
+  margin: 1em 0;
+  border: 1px solid white;
+  border-radius: 5px;
+  color: black;
+}
+
+button {
+  background-color:dodgerblue;
+  color: white;
+  padding: 0.6em 1.2em;
+  border: none;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin-top: 1em;
+}
+
+li {
+  text-align: left;
+  padding: 0.5em 0;
+  border: 1px solid dodgerblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+}
+
+.delete {
+  background-color: dodgerblue;
+}
+
+h1{
+  color: white;
+}
+p{
+  color: white;
+}
