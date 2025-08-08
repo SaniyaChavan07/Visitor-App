@@ -1,10 +1,11 @@
-import { Routes, Route, Link } from 'react-router-dom';
+import { Routes, Route, Link, BrowserRouter } from 'react-router-dom';
 import VisitorPage from './pages/VisitorPage.jsx';
 import EventPage from './pages/EventPage.jsx';
 import Container from './pages/Container.jsx';
 
 function App() {
   return (
+    <BrowserRouter>
     <Container >
     <div className="app">
       <nav className="navbar">
@@ -17,6 +18,7 @@ function App() {
       </Routes>
     </div>
     </Container>
+    </BrowserRouter>
   );
 }
 
